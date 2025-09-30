@@ -1,0 +1,52 @@
+:root{
+  --bg: #ffffff;
+  --card-bg: #f7f7fb;
+  --text: #0b1220;
+  --muted: #6b7280;
+  --accent: #2563eb;
+  --input-bg: #ffffff;
+  --input-border: #e6e9ef;
+  --radius: 12px;
+  --shadow: 0 6px 18px rgba(11,18,32,0.06);
+  --glass: rgba(255,255,255,0.6);
+}
+
+/* respect system preference by default */
+@media (prefers-color-scheme: dark) {
+  :root{
+    --bg: #0b1220;
+    --card-bg: #0f1724;
+    --text: #e6eef8;
+    --muted: #94a3b8;
+    --accent: #60a5fa;
+    --input-bg: #0b1220;
+    --input-border: #1f2937;
+    --shadow: 0 8px 28px rgba(2,6,23,0.6);
+    --glass: rgba(255,255,255,0.03);
+  }
+}
+
+/* explicit theme override via html[data-theme="..."] */
+html[data-theme="light"] {
+  --bg: #ffffff;
+  --card-bg: #f7f7fb;
+  --text: #0b1220;
+  --muted: #6b7280;
+  --accent: #2563eb;
+  --input-bg: #ffffff;
+  --input-border: #e6e9ef;
+  --shadow: 0 6px 18px rgba(11,18,32,0.06);
+  --glass: rgba(255,255,255,0.6);
+}
+
+html[data-theme="dark"] {
+  --bg: #0b1220;
+  --card-bg: #0f1724;
+  --text: #e6eef8;
+  --muted: #94a3b8;
+  --accent: #60a5fa;
+  --input-bg: #0b1220;
+  --input-border: #1f2937;
+  --shadow: 0 8px 28px rgba(2,6,23,0.6);
+  --glass: rgba(255,255,255,0.03);
+}
